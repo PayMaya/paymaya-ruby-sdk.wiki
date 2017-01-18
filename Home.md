@@ -1,0 +1,1 @@
+Welcome to the paymaya-ruby-sdk wiki!
