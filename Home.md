@@ -1,1 +1,1 @@
-Welcome to the paymaya-ruby-sdk wiki!
+Welcome to the PayMaya Ruby SDK wiki!
